@@ -1,10 +1,4 @@
 ####################################################
-# fortran_utils specific .gitignore options:
-
-# auto-generated config.f90 with paths
-src/config/config.f90
-
-####################################################
 # GeoIPS Environment specific .gitignore options:
 
 # auto-generated release note files, all release note information
