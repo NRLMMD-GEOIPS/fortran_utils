@@ -1,12 +1,6 @@
     # # # This source code is subject to the license referenced at
     # # # https://github.com/NRLMMD-GEOIPS.
 
- | # # # and U.S. DOD contractors only; Critical Technology; Oct 2020.
- | # # # Other requests for this document shall be referred to
- | # # # The Office of Naval Research (Code 32).
- | # # # Destroy by any method that will prevent disclosure of contents
- | # # # or reconstruction of the document.
-
 fortran_utils GeoIPS Plugin
 ======================
 
